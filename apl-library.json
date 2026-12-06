@@ -1,0 +1,20 @@
+{
+  "name": "mineru_vl_utils",
+  "package": "mineru_vl_utils",
+  "version": "1.0.0",
+  "title": "مكتبة mineru_vl_utils — مكتبة mineru_vl_utils للغة APL للغة APL",
+  "description": "مكتبة mineru_vl_utils للغة APL. كلمات عربية للغة APL تلف حزمة mineru_vl_utils.",
+  "entry": "mineru_vl_utils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mineru_vl_utils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mineru_vl_utils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mineru_vl_utils"
+}
