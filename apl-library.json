@@ -3,7 +3,7 @@
  "package": "mineru_vl_utils",
  "version": "1.0.0",
  "title": "مكتبة mineru_vl_utils للغة APL",
- "description": "مكتبة mineru_vl_utils للغة APL. كلمات عربية للغة APL تلف حزمة mineru_vl_utils.",
+ "description": "أدوات معالجة مخرجات نماذج MinerU البصرية بأسماء عربية: جداول الصور وصيغها.",
  "entry": "mineru_vl_utils_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
